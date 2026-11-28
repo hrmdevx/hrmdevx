@@ -1,4 +1,4 @@
-<p align="center"> Hi, I'm Hareem Saeeda 👋/p>
+<p align="center"><strong> Hi, I'm Hareem Saeeda </strong> 👋</p>
 
 <p align="center">
   <picture>
