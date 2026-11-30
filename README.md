@@ -24,12 +24,12 @@
 
 I build web projects with **HTML, CSS, and JavaScript**. I’m learning backend development and exploring how web applications work from the user interface to the server.
 
-## 👩‍💻 About Me
+👩‍💻 About Me
 - 💻 Building and improving frontend projects
 - 🌱 Currently learning backend development
 - 🎯 Interested in creating clear, useful web experiences
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
@@ -38,7 +38,7 @@ I build web projects with **HTML, CSS, and JavaScript**. I’m learning backend 
 
 ✨ Featured Project
 🦷 [Dental Website](https://github.com/hrmdevx/dental-website)
-A public website project built with HTML.
+A public website project built with HTML, Tailwind CSS, React.
 
 📫 Connect
 - [GitHub](https://github.com/hrmdevx)
