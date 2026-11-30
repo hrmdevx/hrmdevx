@@ -47,10 +47,8 @@ A public website project built with HTML, Tailwind CSS, React.
 📚 Educational Accounts
 <p align="center">
   <a href="https://www.instagram.com/hrm_dev__/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E53935?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
   <a href="https://www.tiktok.com/@hrm_dev_">
-    <img src="https://img.shields.io/badge/TikTok-Follow-E53935?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
   </a>
 </p>
 
