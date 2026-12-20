@@ -16,14 +16,14 @@
 
 I build web projects with **HTML, CSS, and JavaScript**. I’m learning backend development and exploring how web applications work from the user interface to the server.
 
-## 👩‍💻 About Me
+👩‍💻 About Me
 
 - 💻 Building and improving frontend projects
 - 🌱 Currently learning backend development
 - 🎯 Interested in creating clear, useful web experiences
 - 📚 Web development student, learning step by step through a structured program
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -38,12 +38,12 @@ I build web projects with **HTML, CSS, and JavaScript**. I’m learning backend 
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 </p>
 
-## ✨ Featured Project
+✨ Featured Project
 
-🦷 **[Dental Website](https://github.com/hrmdevx/dental-website)**
+🦷 **[Dental Website](https://github.com/hrmdevx/dental-website]**
 A public website project built with HTML, Tailwind CSS and React.
 
-## 📘 What I'm Learning Right Now
+📘 What I'm Learning Right Now
 
 **Month 1: Foundations and portfolio**
 - Terminal basics, Git fundamentals and GitHub collaboration
@@ -54,17 +54,17 @@ A public website project built with HTML, Tailwind CSS and React.
 - UX, information architecture and wireframing
 - Components and design system basics
 
-## 📂 Practice Repositories
+📂 Practice Repositories
 
 - 🌱 [git-practice](https://github.com/hrmdevx/git-practice): commits, branches, pull requests and merge conflicts
 - 📘 [ts-basics](https://github.com/hrmdevx/ts-basics): small TypeScript examples (types, functions, interfaces)
 
-## 📫 Connect
+📫 Connect
 
 - [GitHub](https://github.com/hrmdevx)
 - [LinkedIn](https://www.linkedin.com/in/hrmdev/)
 
-## 📚 Educational Accounts
+📚 Educational Accounts
 
 <p align="center">
   <a href="https://www.instagram.com/hrm_dev__/">
