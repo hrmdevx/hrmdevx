@@ -1,14 +1,6 @@
 <p align="center"><strong>Hi, I'm Hareem Saeeda</strong> 👋</p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" alt="Hareem Saeeda — Frontend Developer learning backend development; HTML, CSS and JavaScript." width="100%">
-  </picture>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2500&pause=900&color=E53935&center=true&vCenter=true&width=550&height=40&lines=Frontend+Developer;Learning+Backend+Development"
        alt="Frontend Developer · Learning Backend Development">
 </p>
